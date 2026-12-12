@@ -432,7 +432,7 @@ function modal(t,body,cls=''){
 const live='https://kairos321.github.io/act506-review/';
 function share(){
  const url=live+(['home','saved'].includes(route)?'':location.hash);
- modal('分享复习指南',`<img class="qr" alt="复习网站首页二维码" src="./share.png"><b>扫码打开首页 · Scan for the guide</b><p>复制下方链接可分享${chapters[route]?'当前章节或页码':'复习指南'}。链接只分享导读。原课件、收藏和答题记录不会随链接分享。</p><div class="copyBox"><input id="shareLink" readonly aria-label="分享链接 Share link" value="${esc(url)}"><button data-action="copy" class="primary">${ico('copy',17)}复制链接</button></div>`,'shareDialog');
+ modal('分享复习指南',`<img class="qr" alt="复习网站首页二维码" src="./share.png"><b>扫码打开首页 · Scan for the guide</b><p>复制下方链接可分享${chapters[route]?'当前章节或页码':'复习指南'}。原课件和个人记录不会随链接分享。</p><p><a class="outline" href="https://kairos321.github.io/act506-review/lite.html">微信文字版</a>　<a class="outline" href="https://kairos321.github.io/act506-review/review.pdf">双语 PDF</a></p><div class="copyBox"><input id="shareLink" readonly aria-label="分享链接 Share link" value="${esc(url)}"><button data-action="copy" class="primary">${ico('copy',17)}复制链接</button></div>`,'shareDialog');
 }
 function help(){
  modal('如何使用课件页码',`<div class="helptext">
